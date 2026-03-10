@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EuskalTech</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    #slider .carousel-item img {
+      max-height: 300px;
+      width: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#" data-bs-toggle="modal" data-bs-target="#hasieraModal">EuskalTech</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#hasieraModal">Hasiera</a></li>
+        <li class="nav-item"><a class="nav-link" data-bs-toggle="modal" data-bs-target="#guriBuruzModal" href="#">Guri buruz</a></li>
+        <li class="nav-item"><a class="nav-link" data-bs-toggle="modal" data-bs-target="#zerbitzuModal" href="#">Zerbitzuak</a></li>
+        <li class="nav-item"><a class="nav-link" data-bs-toggle="modal" data-bs-target="#kontaktuaModal" href="#">Kontaktua</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- KARRUSELA -->
+<div id="slider" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://plus.unsplash.com/premium_photo-1770682709359-4c770608765b?q=80&w=663&auto=format&fit=crop&ixlib=rb-4.1.0" class="d-block w-100" alt="Slide 1">
+    </div>
+    <div class="carousel-item">
+      <img src="https://plus.unsplash.com/premium_photo-1771254265971-12f3a173c0c1?q=80&w=1228&auto=format&fit=crop&ixlib=rb-4.1.0" class="d-block w-100" alt="Slide 2">
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1722080826167-4ea87368cbc5?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0" class="d-block w-100" alt="Slide 3">
+    </div>
+  </div>
+</div>
+
+<div id="zerbitzuak" class="container my-4">
+  <div class="row">
+    <div class="col-12 col-md-4 mb-3">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Guri buruz</h5>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#guriBuruzModal">Info</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-4 mb-3">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Zerbitzuak</h5>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#zerbitzuModal">Info</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-4 mb-3">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Kontaktua</h5>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#kontaktuaModal">Info</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL HANDIA HASIERA -->
+<div class="modal fade" id="hasieraModal">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Ongi etorri EuskalTech-era</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p>EuskalTech informatika enpresa liderra da, software garapenean, aplikazio mugikorretan, web garapenean eta cloud zerbitzuetan espezializatua.</p>
+        <p>Gure helburua bezeroei soluzio teknologiko pertsonalizatuak eskaintzea da, beren negozioak hobetzeko eta digitalizazio prozesuak errazteko.</p>
+        <p>Langile adituak eta talde esperientziadunak ditugu, azken teknologiak erabiliz eta proiektu bakoitzari arreta berezia eskainiz.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GURI BURUZ -->
+<div class="modal fade" id="guriBuruzModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Guri Buruz</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        EuskalTech informatika enpresa bat da, software garapenean, aplikazio mugikorretan eta cloud zerbitzuetan espezializatua.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ZERBITZUAK -->
+<div class="modal fade" id="zerbitzuModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Zerbitzuak</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li>Web Garapena: webgune erantzunkorrak eta modernoak</li>
+          <li>App Garapena: Android eta iOS aplikazio pertsonalizatuak</li>
+          <li>Cloud Zerbitzuak: hodeiko azpiegitura eta mantentze lanak</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- KONTAKTUA -->
+<div class="modal fade" id="kontaktuaModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Kontaktua</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label">Emaila</label>
+            <input type="email" class="form-control" id="email" placeholder="zure@email.com">
+          </div>
+          <div class="mb-3">
+            <label for="mezua" class="form-label">Mezua</label>
+            <textarea class="form-control" id="mezua" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Bidali</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
